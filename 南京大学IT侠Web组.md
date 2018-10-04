@@ -1,5 +1,5 @@
 # IT侠Landing Page
-* 网址： http://itxia.club/
+* 网址： https://itxia.club/
 * 技术栈： Jekyll
 * 维护： [殷政浩](https://github.com/fibomat)
 
